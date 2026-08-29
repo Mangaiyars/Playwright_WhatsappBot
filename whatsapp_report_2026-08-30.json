@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Srini",
+    "phone": "+918124990999",
+    "status": "Message sent",
+    "last_messages": [
+      "sample message",
+      "Hello Srini, how are you",
+      "Hello Srini, how are you"
+    ]
+  },
+  {
+    "name": "Vanaja",
+    "phone": "+919791052999",
+    "status": "Message sent",
+    "last_messages": [
+      "Ok",
+      "Hello Mom, how are you",
+      "Hello Mom, how are you"
+    ]
+  },
+  {
+    "name": "Nishanth",
+    "phone": "+447393169915",
+    "status": "Message sent",
+    "last_messages": [
+      "Nee call pesu",
+      "Nishanth Uk\nCheck and send to Appa contact\nSkills repeat agudhu",
+      "Hello Nishanth, This is an automated message"
+    ]
+  }
+]
